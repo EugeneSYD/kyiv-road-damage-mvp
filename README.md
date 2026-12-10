@@ -1,5 +1,7 @@
 # Kyiv Road Infrastructure Damage Monitoring (MVP)
 
+> **Note:** This is a prototype. The three road segments are sample data, not real incidents.
+
 An early-stage geospatial prototype designed to map, classify, and track road infrastructure damage caused by drone and missile strikes in the Dniprovskyi District of Kyiv, Ukraine.
 
 **Live map:** https://eugenesyd.github.io/kyiv-road-damage-mvp/dniprovskyi_damage_map.html
